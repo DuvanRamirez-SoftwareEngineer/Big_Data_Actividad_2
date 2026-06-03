@@ -175,5 +175,3 @@ GROUP BY Localidad;
 # 👨‍💻 Autor
 
 **Duván Ramírez**
-
-Institución Universitaria Digital de Antioquia
