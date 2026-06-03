@@ -1,0 +1,161 @@
+Fecha_Hecho;Hora_Hecho;Localidad;Modalidad;Arma_empleada;Elemento_hurtado;Franja_horaria;Denuncia
+13/01/2023;14:50;Fontibon;Raponazo;Sin empleo de armas;Celular;Tarde;NO
+15/01/2023;14:30;Kennedy;Atraco;Arma de fuego;Celular;Tarde;SI
+15/01/2023;15:30;Ciudad Bolivar;Atraco;Contundentes;Celular;Tarde;SI
+17/01/2023;6:20;Engativa;Atraco;Arma blanca;Celular;Mañana;SI
+28/01/2023;15:00;Teusaquillo;Atraco;Arma blanca;Portátil;Tarde;SI
+17/02/2023;10:10;Puente Aranda;Factor Oportunidad;Sin empleo de armas;Celular;Mañana;NO
+20/02/2023;8:55;Engativa;Atraco;Arma blanca;Celular;Mañana;SI
+22/02/2023;19:45;Suba;Raponazo;Sin empleo de armas;Celular;Noche;NO
+10/03/2023;22:15;Chapinero;Atraco;Arma blanca;Dinero;Noche;SI
+14/03/2023;19:00;Fontibon;Atraco;Arma de fuego;Dinero;Noche;SI
+19/03/2023;9:15;Usaquen;Engaño;Sin empleo de armas;Dinero;Mañana;SI
+24/03/2023;18:45;Fontibon;Atraco;Arma de fuego;Dinero;Noche;SI
+25/03/2023;16:35;Ciudad Bolivar;Atraco;Contundentes;Celular;Tarde;SI
+29/03/2023;9:05;Usaquen;Engaño;Sin empleo de armas;Dinero;Mañana;SI
+29/03/2023;18:25;Fontibon;Atraco;Arma de fuego;Dinero;Noche;NO
+5/04/2023;12:00;Engativa;Cosquilleo;Sin empleo de armas;Billetera;Tarde;NO
+15/04/2023;10:55;Engativa;Cosquilleo;Sin empleo de armas;Billetera;Mañana;SI
+30/04/2023;22:00;Suba;Cosquilleo;No reportado;Billetera;Noche;SI
+6/05/2023;16:35;Suba;Engaño;Sin empleo de armas;Dinero;Tarde;NO
+7/05/2023;12:30;Chapinero;Atraco;Arma blanca;Celular;Tarde;NO
+12/05/2023;8:10;Usaquen;Atraco;Arma de fuego;Reloj;Mañana;SI
+22/05/2023;10:15;Fontibon;Factor Oportunidad;No reportado;Portátil;Mañana;NO
+25/05/2023;14:45;Teusaquillo;Atraco;Arma blanca;Portátil;Tarde;SI
+26/05/2023;10:20;Chapinero;Cosquilleo;Arma blanca;Reloj;Mañana;SI
+8/06/2023;15:25;Suba;Cosquilleo;Sin empleo de armas;Documentos;Tarde;SI
+14/06/2023;16:45;Suba;Engaño;Sin empleo de armas;Dinero;Tarde;SI
+19/06/2023;8:00;Kennedy;Raponazo;Sin empleo de armas;Maletín;Mañana;NO
+26/06/2023;12:30;Fontibon;Factor Oportunidad;No reportado;Portátil;Tarde;SI
+30/06/2023;9:20;Fontibon;Engaño;Sin empleo de armas;Celular;Mañana;SI
+30/06/2023;17:55;Bosa;Atraco;Arma blanca;Celular;Tarde;SI
+9/07/2023;16:05;Engativa;Factor Oportunidad;Sin empleo de armas;Bicicleta;Tarde;NO
+16/07/2023;16:40;Engativa;Factor Oportunidad;Sin empleo de armas;Bicicleta;Tarde;SI
+22/07/2023;21:05;Ciudad Bolivar;Atraco;Contundentes;Maletín;Noche;SI
+1/08/2023;13:20;Teusaquillo;Factor Oportunidad;Sin empleo de armas;Portátil;Tarde;NO
+3/08/2023;23:10;Chapinero;Atraco;Arma blanca;Celular;Noche;SI
+6/08/2023;12:50;Teusaquillo;Factor Oportunidad;Sin empleo de armas;Portátil;Tarde;SI
+23/08/2023;20:15;Usaquen;Atraco;Arma blanca;Celular;Noche;NO
+30/08/2023;18:35;Fontibon;Engaño;Sin empleo de armas;Maletín;Noche;NO
+1/09/2023;13:15;Engativa;Raponazo;Sin empleo de armas;Celular;Tarde;NO
+11/09/2023;6:50;Bosa;Raponazo;Sin empleo de armas;Audífonos;Mañana;NO
+13/09/2023;7:00;Puente Aranda;Atraco;Arma de fuego;Bicicleta;Mañana;SI
+14/09/2023;6:30;Puente Aranda;Atraco;Arma de fuego;Bicicleta;Mañana;NO
+20/09/2023;8:00;Bosa;Raponazo;Sin empleo de armas;Audífonos;Mañana;NO
+22/09/2023;8:40;Kennedy;Raponazo;Sin empleo de armas;Bolso;Mañana;SI
+27/09/2023;23:10;Chapinero;Atraco;Arma de fuego;Joyas;Noche;SI
+5/10/2023;11:00;Ciudad Bolivar;Cosquilleo;Sin empleo de armas;Dinero;Mañana;NO
+10/10/2023;7:20;Puente Aranda;Atraco;Arma de fuego;Bicicleta;Mañana;SI
+11/10/2023;11:40;Ciudad Bolivar;Cosquilleo;Sin empleo de armas;Dinero;Mañana;NO
+25/10/2023;14:35;Engativa;Atraco;Arma de fuego;Dinero;Tarde;SI
+25/10/2023;18:00;Fontibon;Raponazo;Sin empleo de armas;Celular;Noche;SI
+2/11/2023;14:40;Usaquen;Factor Oportunidad;Sin empleo de armas;Celular;Tarde;NO
+3/11/2023;11:45;Suba;Cosquilleo;No reportado;Documentos;Mañana;NO
+12/11/2023;21:45;Puente Aranda;Atraco;Arma de fuego;Reloj;Noche;SI
+26/11/2023;17:30;Teusaquillo;Atraco;Contundentes;Celular;Tarde;SI
+28/11/2023;17:45;Teusaquillo;Atraco;Contundentes;Celular;Tarde;SI
+7/12/2023;20:15;Kennedy;Atraco;Arma blanca;Dinero;Noche;SI
+11/12/2023;23:00;Kennedy;Atraco;Arma blanca;Dinero;Noche;SI
+12/12/2023;12:25;Fontibon;Raponazo;Sin empleo de armas;Celular;Tarde;NO
+12/12/2023;17:10;Kennedy;Atraco;Arma blanca;Dinero;Tarde;SI
+15/12/2023;0:20;Puente Aranda;Atraco;Arma de fuego;Reloj;Madrugada;SI
+22/12/2023;13:00;Suba;Cosquilleo;No reportado;Documentos;Tarde;SI
+30/12/2023;23:10;Puente Aranda;Atraco;Arma de fuego;Reloj;Noche;SI
+9/01/2024;7:20;Engativa;Atraco;Arma blanca;Celular;Mañana;SI
+14/01/2024;14:00;Fontibon;Raponazo;Sin empleo de armas;Celular;Tarde;SI
+3/02/2024;7:20;Engativa;Atraco;Arma blanca;Celular;Mañana;SI
+5/02/2024;9:45;Suba;Atraco;Arma blanca;Portátil;Mañana;SI
+18/02/2024;16:50;Chapinero;Factor Oportunidad;Sin empleo de armas;Gafas;Tarde;NO
+29/02/2024;16:20;Chapinero;Factor Oportunidad;Sin empleo de armas;Gafas;Tarde;NO
+8/03/2024;17:35;Kennedy;Factor Oportunidad;No reportado;Documentos;Tarde;SI
+11/03/2024;19:20;Kennedy;Factor Oportunidad;No reportado;Documentos;Noche;NO
+13/03/2024;18:15;Suba;Raponazo;Sin empleo de armas;Celular;Noche;NO
+27/03/2024;10:00;Usaquen;Engaño;Sin empleo de armas;Dinero;Mañana;NO
+16/04/2024;20:30;Bosa;Atraco;Arma de fuego;Celular;Noche;SI
+29/04/2024;9:15;Usaquen;Engaño;Sin empleo de armas;Dinero;Mañana;SI
+15/05/2024;8:05;Usaquen;Atraco;Arma de fuego;Reloj;Mañana;SI
+20/05/2024;17:45;Bosa;Atraco;Arma blanca;Celular;Tarde;SI
+21/05/2024;5:45;Ciudad Bolivar;Raponazo;Sin empleo de armas;Maletín;Madrugada;NO
+4/06/2024;15:00;Teusaquillo;Atraco;Arma blanca;Portátil;Tarde;SI
+6/06/2024;18:50;Bosa;Atraco;Arma blanca;Celular;Noche;SI
+11/06/2024;11:30;Chapinero;Cosquilleo;Arma blanca;Reloj;Mañana;SI
+14/06/2024;16:55;Teusaquillo;Atraco;Arma blanca;Portátil;Tarde;SI
+13/07/2024;9:15;Kennedy;Cosquilleo;Sin empleo de armas;Celular;Mañana;SI
+17/07/2024;21:15;Usaquen;Atraco;Arma blanca;Celular;Noche;SI
+19/07/2024;0:35;Chapinero;Atraco;Arma blanca;Celular;Madrugada;NO
+31/07/2024;23:45;Chapinero;Atraco;Arma blanca;Celular;Noche;SI
+22/08/2024;19:00;Suba;Atraco;Contundentes;Bicicleta;Noche;SI
+1/09/2024;12:30;Engativa;Raponazo;Sin empleo de armas;Celular;Tarde;NO
+7/09/2024;8:40;Bosa;Raponazo;Sin empleo de armas;Audífonos;Mañana;NO
+21/09/2024;7:35;Bosa;Raponazo;Sin empleo de armas;Audífonos;Mañana;NO
+29/09/2024;14:55;Engativa;Atraco;Arma de fuego;Dinero;Tarde;SI
+15/10/2024;22:45;Chapinero;Atraco;Arma de fuego;Joyas;Noche;SI
+28/10/2024;17:40;Fontibon;Raponazo;Sin empleo de armas;Celular;Tarde;NO
+6/11/2024;11:00;Suba;Cosquilleo;No reportado;Documentos;Mañana;SI
+19/11/2024;14:20;Usaquen;Factor Oportunidad;Sin empleo de armas;Celular;Tarde;NO
+5/12/2024;5:40;Engativa;Atraco;Arma blanca;Celular;Madrugada;NO
+8/12/2024;18:15;Kennedy;Atraco;Arma blanca;Dinero;Noche;SI
+9/12/2024;21:55;Kennedy;Atraco;Arma blanca;Dinero;Noche;SI
+18/12/2024;13:55;Kennedy;Atraco;Arma de fuego;Celular;Tarde;SI
+3/01/2025;8:50;Bosa;Cosquilleo;Sin empleo de armas;Billetera;Mañana;NO
+8/01/2025;13:30;Teusaquillo;Atraco;Arma blanca;Portátil;Tarde;SI
+14/01/2025;18:45;Suba;Engaño;Contundentes;Portátil;Noche;NO
+24/01/2025;13:15;Fontibon;Raponazo;Sin empleo de armas;Celular;Tarde;SI
+5/02/2025;22:00;Chapinero;Engaño;Contundentes;Portátil;Noche;SI
+6/02/2025;16:20;Chapinero;Factor Oportunidad;Sin empleo de armas;Gafas;Tarde;NO
+7/02/2025;20:55;Suba;Raponazo;Sin empleo de armas;Celular;Noche;NO
+9/02/2025;20:00;Fontibon;Atraco;Arma de fuego;Dinero;Noche;SI
+10/02/2025;11:10;Usaquen;Engaño;Sin empleo de armas;Dinero;Mañana;NO
+12/02/2025;15:00;Chapinero;Factor Oportunidad;Sin empleo de armas;Gafas;Tarde;SI
+14/02/2025;17:00;Ciudad Bolivar;Atraco;Contundentes;Celular;Tarde;NO
+22/02/2025;20:00;Suba;Raponazo;Sin empleo de armas;Celular;Noche;SI
+9/03/2025;12:35;Engativa;Cosquilleo;Sin empleo de armas;Billetera;Tarde;SI
+9/03/2025;20:40;Teusaquillo;Raponazo;Sin empleo de armas;Maletín;Noche;SI
+11/03/2025;12:30;Suba;Engaño;Arma blanca;Portátil;Tarde;SI
+19/03/2025;0:15;Chapinero;Atraco;Arma blanca;Dinero;Madrugada;SI
+30/03/2025;17:40;Fontibon;Atraco;Arma de fuego;Dinero;Tarde;NO
+10/04/2025;4:55;Puente Aranda;Atraco;Arma de fuego;Celular;Madrugada;SI
+19/04/2025;8:00;Puente Aranda;Atraco;Arma de fuego;Celular;Mañana;SI
+20/04/2025;6:00;Puente Aranda;Atraco;Arma de fuego;Celular;Mañana;SI
+26/04/2025;10:40;Suba;Engaño;Arma blanca;Portátil;Mañana;SI
+4/05/2025;3:45;Ciudad Bolivar;Raponazo;Sin empleo de armas;Maletín;Madrugada;NO
+9/05/2025;11:05;Chapinero;Cosquilleo;Arma blanca;Reloj;Mañana;SI
+10/05/2025;6:55;Fontibon;Engaño;Sin empleo de armas;Celular;Mañana;SI
+14/05/2025;11:00;Chapinero;Cosquilleo;Arma blanca;Reloj;Mañana;SI
+18/05/2025;11:30;Fontibon;Factor Oportunidad;No reportado;Portátil;Mañana;SI
+18/05/2025;12:15;Chapinero;Cosquilleo;Arma blanca;Reloj;Tarde;SI
+18/05/2025;16:30;Suba;Engaño;Sin empleo de armas;Dinero;Tarde;SI
+20/05/2025;8:00;Fontibon;Engaño;Sin empleo de armas;Celular;Mañana;NO
+21/05/2025;7:45;Fontibon;Engaño;Sin empleo de armas;Celular;Mañana;NO
+26/05/2025;9:45;Kennedy;Raponazo;Sin empleo de armas;Maletín;Mañana;SI
+30/05/2025;12:00;Fontibon;Factor Oportunidad;No reportado;Portátil;Tarde;SI
+30/05/2025;18:00;Suba;Engaño;Sin empleo de armas;Dinero;Noche;NO
+5/06/2025;17:30;Suba;Raponazo;Arma blanca;Portátil;Tarde;NO
+7/06/2025;18:15;Bosa;Atraco;Arma blanca;Celular;Noche;SI
+11/06/2025;23:10;Suba;Cosquilleo;Sin empleo de armas;Portátil;Noche;NO
+15/06/2025;8:25;Usaquen;Atraco;Arma de fuego;Reloj;Mañana;NO
+15/06/2025;16:40;Suba;Cosquilleo;Sin empleo de armas;Documentos;Tarde;NO
+25/06/2025;16:25;Suba;Engaño;Sin empleo de armas;Dinero;Tarde;SI
+29/06/2025;7:25;Usaquen;Atraco;Arma de fuego;Reloj;Mañana;SI
+11/07/2025;20:15;Fontibon;Engaño;Sin empleo de armas;Maletín;Noche;NO
+11/07/2025;23:50;Chapinero;Atraco;Arma blanca;Celular;Noche;SI
+15/07/2025;8:25;Kennedy;Cosquilleo;Sin empleo de armas;Celular;Mañana;NO
+15/07/2025;17:35;Engativa;Factor Oportunidad;Sin empleo de armas;Bicicleta;Tarde;NO
+18/07/2025;8:40;Kennedy;Cosquilleo;Sin empleo de armas;Celular;Mañana;NO
+25/07/2025;17:35;Bosa;Atraco;Arma blanca;Celular;Tarde;SI
+29/07/2025;9:30;Kennedy;Cosquilleo;Sin empleo de armas;Celular;Mañana;SI
+2/08/2025;9:00;Kennedy;Raponazo;Sin empleo de armas;Bolso;Mañana;NO
+4/08/2025;23:40;Chapinero;Atraco;Arma blanca;Celular;Noche;SI
+22/08/2025;14:25;Engativa;Atraco;Arma de fuego;Dinero;Tarde;SI
+26/08/2025;8:05;Kennedy;Raponazo;Sin empleo de armas;Bolso;Mañana;SI
+7/09/2025;21:30;Usaquen;Atraco;Arma blanca;Celular;Noche;SI
+17/09/2025;13:10;Engativa;Atraco;Arma de fuego;Dinero;Tarde;SI
+27/10/2025;13:05;Engativa;Raponazo;Sin empleo de armas;Celular;Tarde;SI
+27/10/2025;20:25;Usaquen;Cosquilleo;Sin empleo de armas;Celular;Noche;NO
+29/10/2025;19:30;Usaquen;Cosquilleo;Sin empleo de armas;Celular;Noche;NO
+10/11/2025;12:15;Suba;Cosquilleo;No reportado;Documentos;Tarde;NO
+13/11/2025;7:45;Bosa;Atraco;Contundentes;Bicicleta;Mañana;SI
+26/11/2025;13:45;Usaquen;Factor Oportunidad;Sin empleo de armas;Celular;Tarde;NO
+1/12/2025;21:20;Ciudad Bolivar;Raponazo;Sin empleo de armas;Celular;Noche;NO
+2/12/2025;22:50;Puente Aranda;Atraco;Arma de fuego;Reloj;Noche;SI
+20/12/2025;13:45;Usaquen;Factor Oportunidad;Sin empleo de armas;Celular;Tarde;NO
